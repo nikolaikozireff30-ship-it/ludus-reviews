@@ -3470,5 +3470,20 @@
   "owner_replied": false,
   "place": "complex",
   "first_seen": "2026-12-06T08:00:31+07:00"
+ },
+ "google:Ci9DQUlRQUNvZENodHljRjlvT25NdFVYQmxTa3hNUVdveWJGWnlSbVZqU1ZoVk5uYxAB": {
+  "source": "google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25NdFVYQmxTa3hNUVdveWJGWnlSbVZqU1ZoVk5uYxAB",
+  "rating": 1,
+  "author": "Dimmm New",
+  "date": "2026-11-29",
+  "text": "The opening went poorly, and the organization was subpar. There was zero consideration for the guests.",
+  "text_en": "",
+  "lang": "en",
+  "title": "",
+  "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25NdFVYQmxTa3hNUVdveWJGWnlSbVZqU1ZoVk5uYxAB!2m1!1s0x0:0x194007263b5aa41a!3m1!1s2@1:CAIQACodChtycF9oOnMtUXBlSkxMQWoybFZyRmVjSVhVNnc%7C%7C?hl=en-US",
+  "owner_replied": false,
+  "place": "complex",
+  "first_seen": "2026-12-07T08:00:33+07:00"
  }
 }
