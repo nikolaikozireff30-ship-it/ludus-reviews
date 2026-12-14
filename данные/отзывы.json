@@ -3530,5 +3530,20 @@
   "owner_replied": false,
   "place": "massage",
   "first_seen": "2026-12-13T08:00:35+07:00"
+ },
+ "google:Ci9DQUlRQUNvZENodHljRjlvT25KV1dsZDVlVk5LVFcweVRFMTFUMHhFWmw5YWExRRAB": {
+  "source": "google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25KV1dsZDVlVk5LVFcweVRFMTFUMHhFWmw5YWExRRAB",
+  "rating": 5,
+  "author": "Greta",
+  "date": "2026-12-13",
+  "text": "Отличный новый зал, хорошие тренажеры<br>Из минусов: некоторые блогеры сделали из зала студию, ГРОМКО снимают разговорные видео 🥲",
+  "text_en": "Great new gym, good equipment<br>Cons: Some bloggers have turned the gym into a studio and are filming LOUD conversation videos 🥲",
+  "lang": "ru",
+  "title": "",
+  "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25KV1dsZDVlVk5LVFcweVRFMTFUMHhFWmw5YWExRRAB!2m1!1s0x0:0x413b47acee7ec37c!3m1!1s2@1:CAIQACodChtycF9oOnJWWld5eVNKTW0yTE11T0xEZl9aa1E%7C%7C?hl=en-US",
+  "owner_replied": false,
+  "place": "gym",
+  "first_seen": "2026-12-14T08:00:32+07:00"
  }
 }
