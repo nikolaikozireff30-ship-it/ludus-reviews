@@ -3575,5 +3575,35 @@
   "owner_replied": false,
   "place": "complex",
   "first_seen": "2026-12-16T08:00:32+07:00"
+ },
+ "google:Ci9DQUlRQUNvZENodHljRjlvT2pkM1dXODNhVXN5ZG1seFJqSTBkMHhsY0hwWU9WRRAB": {
+  "source": "google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pkM1dXODNhVXN5ZG1seFJqSTBkMHhsY0hwWU9WRRAB",
+  "rating": 1,
+  "author": "Yautja1",
+  "date": "2026-12-09",
+  "text": "Very disappointing experience. The customer service was extremely poor, and the attitude of the staff was unwelcoming and unprofessional.<br><br>First impressions matter, and unfortunately this place failed miserably. A business should treat everyone with basic courtesy and respect.<br><br>Would not recommend.",
+  "text_en": "",
+  "lang": "en",
+  "title": "",
+  "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pkM1dXODNhVXN5ZG1seFJqSTBkMHhsY0hwWU9WRRAB!2m1!1s0x0:0x413b47acee7ec37c!3m1!1s2@1:CAIQACodChtycF9oOjd3WW83aUsydmlxRjI0d0xlcHpYOVE%7C%7C?hl=en-US",
+  "owner_replied": false,
+  "place": "gym",
+  "first_seen": "2026-12-17T08:00:33+07:00"
+ },
+ "google:Ci9DQUlRQUNvZENodHljRjlvT2xoVWNXZHpjbE5mUkVwekxUTnpNMVpyWDBOS1JtYxAB": {
+  "source": "google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoVWNXZHpjbE5mUkVwekxUTnpNMVpyWDBOS1JtYxAB",
+  "rating": 5,
+  "author": "Ohlala & Solala - nachhaltig & gesund (Andrea Sokol)",
+  "date": "2026-12-16",
+  "text": "There is phang she is wonderful & very empathetic ⭐️⭐️⭐️⭐️⭐️",
+  "text_en": "",
+  "lang": "en",
+  "title": "",
+  "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xoVWNXZHpjbE5mUkVwekxUTnpNMVpyWDBOS1JtYxAB!2m1!1s0x0:0xbfc8579d67588a2e!3m1!1s2@1:CAIQACodChtycF9oOlhUcWdzclNfREpzLTNzM1ZrX0NKRmc%7C%7C?hl=en-US",
+  "owner_replied": true,
+  "place": "massage",
+  "first_seen": "2026-12-17T08:00:33+07:00"
  }
 }
