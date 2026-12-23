@@ -3755,5 +3755,20 @@
   "owner_replied": false,
   "place": "massage",
   "first_seen": "2026-12-22T08:00:36+07:00"
+ },
+ "google:Ci9DQUlRQUNvZENodHljRjlvT2pCa2JEbG1aVXhyV1doQlZXWkpRWGxqVHpZMWNGRRAB": {
+  "source": "google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCa2JEbG1aVXhyV1doQlZXWkpRWGxqVHpZMWNGRRAB",
+  "rating": 3,
+  "author": "Антон Свичкарь",
+  "date": "2026-12-15",
+  "text": "This is probably the best gym in Phuket, but the changing room is very small—it only has 30 lockers, and they’re all occupied even during off-peak hours. Also, there are no towels available—neither free nor for rent.",
+  "text_en": "",
+  "lang": "en",
+  "title": "",
+  "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCa2JEbG1aVXhyV1doQlZXWkpRWGxqVHpZMWNGRRAB!2m1!1s0x0:0x413b47acee7ec37c!3m1!1s2@1:CAIQACodChtycF9oOjBkbDlmZUxrWWhBVWZJQXljTzY1cFE%7C%7C?hl=en-US",
+  "owner_replied": false,
+  "place": "gym",
+  "first_seen": "2026-12-23T08:00:41+07:00"
  }
 }
