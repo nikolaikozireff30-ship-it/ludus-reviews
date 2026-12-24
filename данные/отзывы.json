@@ -3770,5 +3770,20 @@
   "owner_replied": false,
   "place": "gym",
   "first_seen": "2026-12-23T08:00:41+07:00"
+ },
+ "google:Ci9DQUlRQUNvZENodHljRjlvT2kxT2JVdFdNelo2UzNrNFJHdEVPSGMzYVVkVFMwRRAB": {
+  "source": "google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kxT2JVdFdNelo2UzNrNFJHdEVPSGMzYVVkVFMwRRAB",
+  "rating": 5,
+  "author": "Serg SV",
+  "date": "2026-12-23",
+  "text": "",
+  "text_en": "",
+  "lang": "",
+  "title": "",
+  "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2kxT2JVdFdNelo2UzNrNFJHdEVPSGMzYVVkVFMwRRAB!2m1!1s0x0:0x194007263b5aa41a!3m1!1s2@1:CAIQACodChtycF9oOi1ObUtWMzZ6S3k4RGtEOHc3aUdTS0E%7C%7C?hl=en-US",
+  "owner_replied": false,
+  "place": "complex",
+  "first_seen": "2026-12-24T08:00:36+07:00"
  }
 }
