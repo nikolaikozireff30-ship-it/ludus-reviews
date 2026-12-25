@@ -3785,5 +3785,20 @@
   "owner_replied": false,
   "place": "complex",
   "first_seen": "2026-12-24T08:00:36+07:00"
+ },
+ "google:Ci9DQUlRQUNvZENodHljRjlvT21abFZETTNOM05qUWtwS1NHZHRaVmd3T0hoaFZVRRAB": {
+  "source": "google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21abFZETTNOM05qUWtwS1NHZHRaVmd3T0hoaFZVRRAB",
+  "rating": 5,
+  "author": "Nes Tajjiou",
+  "date": "2026-12-24",
+  "text": "Great place to train and the people are so kind and humble.",
+  "text_en": "",
+  "lang": "en",
+  "title": "",
+  "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21abFZETTNOM05qUWtwS1NHZHRaVmd3T0hoaFZVRRAB!2m1!1s0x0:0x194007263b5aa41a!3m1!1s2@1:CAIQACodChtycF9oOmZlVDM3N3NjQkpKSGdtZVgwOHhhVUE%7C%7C?hl=en-US",
+  "owner_replied": false,
+  "place": "complex",
+  "first_seen": "2026-12-25T08:00:40+07:00"
  }
 }
