@@ -3800,5 +3800,35 @@
   "owner_replied": false,
   "place": "complex",
   "first_seen": "2026-12-25T08:00:40+07:00"
+ },
+ "google:Ci9DQUlRQUNvZENodHljRjlvT201SFkwVmpPVTR4T1RBdGJYcFJWazlYZDFKU1pHYxAB": {
+  "source": "google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201SFkwVmpPVTR4T1RBdGJYcFJWazlYZDFKU1pHYxAB",
+  "rating": 5,
+  "author": "Руслан Заякин",
+  "date": "2026-12-25",
+  "text": "",
+  "text_en": "",
+  "lang": "",
+  "title": "",
+  "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT201SFkwVmpPVTR4T1RBdGJYcFJWazlYZDFKU1pHYxAB!2m1!1s0x0:0x194007263b5aa41a!3m1!1s2@1:CAIQACodChtycF9oOm5HY0VjOU4xOTAtbXpRVk9Xd1JSZGc%7C%7C?hl=en-US",
+  "owner_replied": false,
+  "place": "complex",
+  "first_seen": "2026-12-26T08:00:41+07:00"
+ },
+ "google:Ci9DQUlRQUNvZENodHljRjlvT201clkyaHhNVVp4V0ZVeVJuWkdkemx3UW5CdFVFRRAB": {
+  "source": "google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201clkyaHhNVVp4V0ZVeVJuWkdkemx3UW5CdFVFRRAB",
+  "rating": 5,
+  "author": "Olga L",
+  "date": "2026-12-25",
+  "text": "I had such an amazing experience. The sports massage was absolutely fantastic. Girls at the redemption are so friendly and welcoming.<br>Would absolutely recommend and will come back again.",
+  "text_en": "",
+  "lang": "en",
+  "title": "",
+  "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT201clkyaHhNVVp4V0ZVeVJuWkdkemx3UW5CdFVFRRAB!2m1!1s0x0:0xbfc8579d67588a2e!3m1!1s2@1:CAIQACodChtycF9oOm5rY2hxMUZxWFUyRnZGdzlwQnBtUEE%7C%7C?hl=en-US",
+  "owner_replied": false,
+  "place": "massage",
+  "first_seen": "2026-12-26T08:00:41+07:00"
  }
 }
