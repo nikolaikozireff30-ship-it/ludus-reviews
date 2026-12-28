@@ -3845,5 +3845,20 @@
   "owner_replied": false,
   "place": "complex",
   "first_seen": "2026-12-27T08:00:41+07:00"
+ },
+ "google:Ci9DQUlRQUNvZENodHljRjlvT25KU1NtcFpaREpqVjNOaVVqaElWbXN6VW1rME1HYxAB": {
+  "source": "google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25KU1NtcFpaREpqVjNOaVVqaElWbXN6VW1rME1HYxAB",
+  "rating": 5,
+  "author": "Tevfik Kucuk",
+  "date": "2026-12-27",
+  "text": "The sport complex is verry clean, and the staff is verry kind like every Thai!",
+  "text_en": "",
+  "lang": "en",
+  "title": "",
+  "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25KU1NtcFpaREpqVjNOaVVqaElWbXN6VW1rME1HYxAB!2m1!1s0x0:0x194007263b5aa41a!3m1!1s2@1:CAIQACodChtycF9oOnJSSmpZZDJjV3NiUjhIVmszUmk0MGc%7C%7C?hl=en-US",
+  "owner_replied": false,
+  "place": "complex",
+  "first_seen": "2026-12-28T08:00:56+07:00"
  }
 }
