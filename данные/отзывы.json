@@ -3950,5 +3950,35 @@
   "owner_replied": false,
   "place": "massage",
   "first_seen": "2026-12-30T08:00:37+07:00"
+ },
+ "google:Ci9DQUlRQUNvZENodHljRjlvT21OVFJHNDRhMGQwVmtSTVNFaFdWR2hDTmpNM1NFRRAB": {
+  "source": "google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OVFJHNDRhMGQwVmtSTVNFaFdWR2hDTmpNM1NFRRAB",
+  "rating": 5,
+  "author": "Y. Ay",
+  "date": "2026-12-30",
+  "text": "Hat alles was man braucht top Geräte und sauber !",
+  "text_en": "It has everything you need, top-quality equipment and clean!",
+  "lang": "de",
+  "title": "",
+  "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21OVFJHNDRhMGQwVmtSTVNFaFdWR2hDTmpNM1NFRRAB!2m1!1s0x0:0x413b47acee7ec37c!3m1!1s2@1:CAIQACodChtycF9oOmNTRG44a0d0VkRMSEhWVGhCNjM3SEE%7C%7C?hl=en-US",
+  "owner_replied": false,
+  "place": "gym",
+  "first_seen": "2026-12-31T08:00:52+07:00"
+ },
+ "google:Ci9DQUlRQUNvZENodHljRjlvT25oMFlsRkROVjh3VFMxM2FqVjZhMHgyVW1Od00wRRAB": {
+  "source": "google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oMFlsRkROVjh3VFMxM2FqVjZhMHgyVW1Od00wRRAB",
+  "rating": 1,
+  "author": "Анастасия Гейман",
+  "date": "2026-12-30",
+  "text": "Обслуживание персоналом на рецепе низкого уровня. Просто симпатичные девчонки, не умеющие общаться с клиентами. Это странный подход к выбору кадров и обучению работе с людьми. Тренажерный зал очень маленький для такого большого комплекса, дублей у тренажеров нет, разве что один тяговый станок в двух экземплярах, а людей много.<br><br>Не хотели устанавливать приложение на телефон, и просили альтернативу для доступа в зал. Получили балаган из претензий от рецепа, только одна девушка решила вникнуть и разобраться без хамства.<br>Дохаживаем абонемент и будем искать другой зал.",
+  "text_en": "The reception staff is subpar. They're just pretty girls who don't know how to interact with customers. This is a strange approach to hiring and training people. The gym is very small for such a large complex, there are no duplicate machines, except for one rowing machine, and there are a lot of people.<br><br>We didn't want to install the app on our phones and asked for an alternative way to access the gym. We received a charade of complaints from reception, but only one girl decided to understand and sort things out without being rude.<br>We're finishing our membership and will look for another gym.",
+  "lang": "ru",
+  "title": "",
+  "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25oMFlsRkROVjh3VFMxM2FqVjZhMHgyVW1Od00wRRAB!2m1!1s0x0:0x413b47acee7ec37c!3m1!1s2@1:CAIQACodChtycF9oOnh0YlFDNV8wTS13ajV6a0x2UmNwM0E%7C%7C?hl=en-US",
+  "owner_replied": false,
+  "place": "gym",
+  "first_seen": "2026-12-31T08:00:52+07:00"
  }
 }
