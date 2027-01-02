@@ -4055,5 +4055,20 @@
   "owner_replied": false,
   "place": "massage",
   "first_seen": "2027-01-01T08:00:32+07:00"
+ },
+ "google:Ci9DQUlRQUNvZENodHljRjlvT2xwU1QwNVpjRFF5Tm05WmFWUkxjVWxWV2pCSVIwRRAB": {
+  "source": "google",
+  "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwU1QwNVpjRFF5Tm05WmFWUkxjVWxWV2pCSVIwRRAB",
+  "rating": 5,
+  "author": "Andres Martinez",
+  "date": "2027-01-01",
+  "text": "",
+  "text_en": "",
+  "lang": "",
+  "title": "",
+  "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xwU1QwNVpjRFF5Tm05WmFWUkxjVWxWV2pCSVIwRRAB!2m1!1s0x0:0x194007263b5aa41a!3m1!1s2@1:CAIQACodChtycF9oOlpST05ZcDQyNm9ZaVRLcUlVWjBIR0E%7C%7C?hl=en-US",
+  "owner_replied": false,
+  "place": "complex",
+  "first_seen": "2027-01-02T08:00:33+07:00"
  }
 }

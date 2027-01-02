@@ -5214,5 +5214,42 @@
     }
    }
   }
+ },
+ "2027-01-02": {
+  "g_rating": 4.4,
+  "g_count": 171,
+  "t_rating": 4.8,
+  "t_count": 23,
+  "places": {
+   "google": {
+    "complex": {
+     "label": "Sports Complex",
+     "r": 4.4,
+     "c": 171
+    },
+    "gym": {
+     "label": "Gym & Fitness",
+     "r": 4.1,
+     "c": 38
+    },
+    "massage": {
+     "label": "Massage",
+     "r": 4.9,
+     "c": 88
+    },
+    "shop": {
+     "label": "Sports Shop",
+     "r": 5,
+     "c": 23
+    }
+   },
+   "tripadvisor": {
+    "ta": {
+     "label": "TripAdvisor",
+     "r": 4.8,
+     "c": 23
+    }
+   }
+  }
  }
 }
